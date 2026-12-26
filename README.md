@@ -1,10 +1,19 @@
-# Nessus pro功能介紹
-Nessus Professional 是目前最廣泛使用的弱點掃描工具之一，無論是資安工程師、系統管理員，甚至是顧問，都能透過它快速發現環境中的漏洞與弱點。
+# Nessus Professional｜介面與報告閱讀筆記
 
----
+這是我在 2025 年 9 月整理的介面筆記，記錄當時的報告語言、側欄分類與設定名稱。新版介面可能已有調整，實際名稱請以使用中的版本為準。
+
+## 手上的報告適合怎麼整理？
+
+| 想回答的問題 | 可以參考 |
+| --- | --- |
+| 這份匯出檔有哪些項目要交給維運團隊？ | [NessusToReportExcel](https://github.com/and910805/NessusToReportExcel) 把含 CVE 的資料列整理成 Excel 追蹤表。 |
+| 和上次相比，修補計畫進度有什麼變化？ | [Nessus 弱點管理儀表板](https://github.com/and910805/Nessus-Vulnerability-Dashboard) 比較每日快照，並呈現修補計畫與進度。 |
+
+比較不同日期的數據時，請先對齊資產範圍、例外與風險篩選條件，避免把範圍改變當成修補成果。
+
 ##  Plugin Detail Locale（語言設定）
 
-Nessus 介面永遠是英文，但你可以在 **About → Plugin Detail Locale** 設定漏洞報告語言：
+當時使用的版本以英文顯示介面，可在 **About → Plugin Detail Locale** 設定漏洞報告語言：
 
 * 支援 English / 繁體中文 / 簡體中文 / 日文 …
 * 影響範圍：Plugin 描述、報告輸出內容
@@ -14,7 +23,7 @@ Nessus 介面永遠是英文，但你可以在 **About → Plugin Detail Locale*
 
 ##  左側選單功能介紹
 
-Nessus Pro 的操作介面雖然固定為英文，但分類清楚，以下是主要功能：
+以下分類依當時使用的版本整理。
 
 ![https://ithelp.ithome.com.tw/upload/images/20250904/20171891HJOKkJuwtY.png](https://ithelp.ithome.com.tw/upload/images/20250904/20171891HJOKkJuwtY.png)
 
@@ -148,5 +157,3 @@ Nessus Pro 的操作介面雖然固定為英文，但分類清楚，以下是主
 * **Terrascan** → DevSecOps 雲端安全檢查
 
 無論是臨時測試還是定期稽核，Nessus Pro 都能提供完整支援。
-
-
